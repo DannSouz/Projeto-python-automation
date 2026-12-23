@@ -71,8 +71,6 @@ Desenvolvido durante meus estudos em **Python** e **Engenharia de Software**, es
 
 ˚₊‧꒰ა 🎀 ໒꒱ ‧₊˚
 
-💗 automatizando • aprendendo • evoluindo 💗
-
 🌷 por [Danna Souza](https://github.com/DannSouz) 🌷
 
 ⋆｡‧˚ʚ♡ɞ˚‧｡⋆
